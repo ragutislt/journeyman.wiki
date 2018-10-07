@@ -1,4 +1,6 @@
-# Entities in the application
+An entity is an abstraction of some real world element.  
+In object oriented programming (OOP), ideally, the code should reflect real-life entities, their behaviour and interactions.
+***
 
 * User/Customer
 * Visit Object  
