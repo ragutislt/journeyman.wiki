@@ -1,6 +1,6 @@
 These are the requirements:
 
-1. User fills in a questionaire, gets reccomended itinerary.
+1. User fills in a questionnaire, gets recommended itinerary.
 2. Questionnaire consists of:
     1. Travel type? (hiking, car trip, ...)
     2. ...
