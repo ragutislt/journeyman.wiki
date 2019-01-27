@@ -15,3 +15,6 @@ For backend:
 
 For data:
 * NoSQL or a mix of SQL and NoSQL ?
+
+Server hosting:
+* AWS (?)
