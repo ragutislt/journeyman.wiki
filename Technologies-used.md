@@ -3,6 +3,7 @@ For the frontend app:
 * Redux
 * Hateoas or GraphQL
 * Clean architecture
+  React component libraries should be encapsulated and separated behind my custom components so that they could be easily replaced. (not too much unnecessary work?)
 * Jest for testing
 * JSS for styling?
 
@@ -18,3 +19,7 @@ For data:
 
 Server hosting:
 * AWS (?)
+
+
+Other ideas:
+* For things that might repeat on both the server and the client (e.g. validation?), write a separate kotlin module that would compile code to both Java and Javascript.
