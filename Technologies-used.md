@@ -1,6 +1,7 @@
 For the frontend app:
 * React
 * Redux
+** Use Normalizr to normalize state
 * Hateoas or GraphQL
 * Clean architecture
   React component libraries should be encapsulated and separated behind my custom components so that they could be easily replaced. (not too much unnecessary work?)
