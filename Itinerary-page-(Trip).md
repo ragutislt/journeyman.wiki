@@ -7,3 +7,16 @@ Utilise icons to express some information (for example a car icon to express dis
 Maybe a table should be expandable to show interesting objects in that location.
 
 Or the whole table should be a big list instead, tables look a bit too serious
+
+## Plan
+
+Have an itinerary view page (not modifiable):
+* List of objects
+* Each object can be clicked on to expand more information about it
+* A map with all the objects connected by a route
+* Global itinerary stats
+
+Make itinerary page modifiable (with a modify button):
+* Modify objects - remove, reorder, add new (with search functionality)
+* Change time planned to spend
+* 
