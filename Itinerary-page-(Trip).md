@@ -8,6 +8,8 @@ Maybe a table should be expandable to show interesting objects in that location.
 
 Or the whole table should be a big list instead, tables look a bit too serious
 
+Each travel part should have links to buy travel tickets (bus, train, flight, car rental). This should be available somewhere for the whole trip as well. Bus tickets can always be directed to one particular site (flixbus, same with train)
+
 ## Plan
 
 Have an itinerary view page (not modifiable):
