@@ -1,2 +1,3 @@
 Information that is in the database about the object
+
 Can be linked with more links - to wikipedia, other sources...
