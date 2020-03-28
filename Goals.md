@@ -5,3 +5,12 @@ Main points:
 2. Must be able to create an itinerary (selecting some points, modular)
 3. Must be able to select a couple of itineraries from presets
 4. Must have user profile
+
+# Objectives
+1. Define first user stories (3 stories)
+2. Write spec (cucumber) for the first story set
+3. Tech design of stories (what business rules, what modules, components, ...)
+4. Integration tests
+5. Component design
+6. Unit tests
+7. Coding
