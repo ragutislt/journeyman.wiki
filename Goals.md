@@ -6,7 +6,7 @@ Main points:
 3. Must be able to select a couple of itineraries from presets
 4. Must have user profile
 
-# Objectives
+# Objectives (for each 'sprint')
 1. Define first user stories (3 stories)
 2. Write spec (cucumber) for the first story set
 3. Tech design of stories (what business rules, what modules, components, ...)
