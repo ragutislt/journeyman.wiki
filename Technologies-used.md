@@ -27,3 +27,4 @@ Requirements:
 
 Other ideas:
 * For things that might repeat on both the server and the client (e.g. validation?), write a separate kotlin module that would compile code to both Java and Javascript.
+* Use DDD
