@@ -11,7 +11,7 @@ For the frontend app:
 For backend:
 * Kotlin
 * Swagger for documentation
-* Spring?
+* Ktor?
 * Clean architecture
 * Junit, Mockito
 
@@ -21,6 +21,9 @@ For data:
 Server hosting:
 * AWS (?)
 
+Requirements:
+* Cucumber for acceptance tests and specification
+* Cypress ?
 
 Other ideas:
 * For things that might repeat on both the server and the client (e.g. validation?), write a separate kotlin module that would compile code to both Java and Javascript.
