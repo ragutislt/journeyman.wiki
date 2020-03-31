@@ -14,3 +14,6 @@ Main points:
 5. Component design
 6. Unit tests
 7. Coding
+
+# Sprint 1 (Mar 30 - Apr 5)
+See sprint1 features folder in spec module
